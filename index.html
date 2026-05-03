@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Holidae Travel</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<h1>Holidae</h1>
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<nav id="nav">
+<a href="index.html">Home</a>
+<a href="packages.html">Packages</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="container">
+<h2>Your Dream Holiday Starts Here</h2>
+<p>Explore the world's best destinations</p>
+<a href="packages.html" class="btn">View Packages</a>
+</div>
+</section>
+
+<section class="slider">
+<h2>Top Destinations</h2>
+
+<button onclick="prevSlide()">◀</button>
+
+<img id="slide" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+
+<button onclick="nextSlide()">▶</button>
+
+</section>
+
+<section class="video">
+<h2>Travel Inspiration</h2>
+<iframe class="video-frame"
+src="https://www.youtube.com/embed/Bf7WOfZ4l5A"
+allowfullscreen></iframe>
+</section>
+
+<footer>
+<p>© 2026 Holidae Travel</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
